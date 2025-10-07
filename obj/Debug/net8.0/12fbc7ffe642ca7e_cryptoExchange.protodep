@@ -1,0 +1,3 @@
+obj\Debug\net8.0\Protos/CryptoExchange.cs \
+obj\Debug\net8.0\Protos/CryptoExchangeGrpc.cs: C:/Users/YodgarovInc/.nuget/packages/grpc.tools/2.57.0/build/native/include/google/protobuf/timestamp.proto\
+ Protos/cryptoExchange.proto
